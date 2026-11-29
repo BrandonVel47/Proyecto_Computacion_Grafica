@@ -100,7 +100,16 @@ El recorrido de 105 segundos parte de un túnel oscuro, muestra el paso de un tr
 - **Video final con audio (105 s, 1080p, 24 fps):** [`renders/LaLineaCero.mp4`](renders/LaLineaCero.mp4)
 - **Informe de pruebas automáticas (12/12 aprobadas):** [`docs/pruebas_resultados.txt`](docs/pruebas_resultados.txt)
 
-*(Agrega aquí 2 o 3 capturas de pantalla representativas —por ejemplo, subiendo `captura_anden.png` y `captura_pasillo.png` a `renders/`— y enlázalas con `![Descripción](renders/captura_anden.png)` antes de tu entrega final).*
+### Capturas del recorrido
+
+**Llegada al andén y tren aproximándose (cuadro 400)**  
+![Llegada al andén](renders/captura_anden.png)
+
+**Acceso con torniquetes y escalera (cuadro 1300)**  
+![Acceso y escalera](renders/captura_escalera.png)
+
+**Vestíbulo y cortina metálica de salida (cuadro 2450)**  
+![Vestíbulo y salida](renders/captura_vestibulo.png)
 
 ## Créditos, licencias y uso de IA
 
