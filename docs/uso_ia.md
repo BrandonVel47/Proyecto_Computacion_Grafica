@@ -1,16 +1,24 @@
 # Uso de Herramientas de IA
 
-Bitácora de uso de IA del proyecto *La Línea Cero*. Se actualiza en cada sesión de trabajo.
-Todo componente apoyado con IA fue revisado, ejecutado y adaptado por el autor, quien debe
-poder explicarlo técnicamente.
+Bitácora de uso de IA del proyecto *La Línea Cero* (resumida también en la sección 7.7 y el
+Anexo A del reporte técnico).
 
-| Fecha | Herramienta | Para qué se usó | Contribución original del autor |
-|---|---|---|---|
-| 2026-11-23 | Claude (Anthropic) | Plan por fases para los días disponibles, propuesta inicial de layout y primer script de geometría en `bpy` | Tema, propuesta del proyecto y objetivos; ejecución y revisión del script en Blender |
-| 2026-11-24 | Claude (Anthropic) | Reescritura del script de geometría (v2) para seguir el diseño de las fotos de referencia | Selección de las fotos de referencia y decisión de rediseñar la estación según ellas; ejecución y revisión del resultado |
-| 2026-11-25 | Claude (Anthropic) | Reorganización de los scripts en módulos compartidos (`layout.py`, `lib_bpy.py`) y script 02 del vagón, torniquetes y escalera; prueba automática de los scripts sin interfaz | Referencias fotográficas, revisión de las capturas del modelo en Blender y decisiones de diseño |
-| 2026-11-25 | Claude (Anthropic) | Scripts 03 (materiales procedurales) y 04 (iluminación, parpadeo y niebla), ruedas del vagón; pruebas con renders de verificación | Observación del defecto del vagón flotando, selección de referencias y revisión de resultados en Blender |
-| 2026-11-25 | Claude (Anthropic) | Script 05 del recorrido de cámara (spline, punto de mira, lentes y marcadores) y ajuste de sombras de EEVEE tras el aviso de memoria de sombras | Reporte de los errores en Blender (sin cámara y buffer de sombras), revisión del resultado y decisiones del recorrido |
-| 2026-11-26 | Claude (Anthropic) | Ampliación del escenario: scripts 03 (escalera, pasillo y vestíbulo), 04 (detalles y señalización) y 05 (tren en movimiento); reorganización de materiales, iluminación y cámara como 06 a 08 (cámara por longitud de arco) y script 00 que construye todo; pruebas con renders de verificación | Idea de extender la estación con pasillos y un tren en movimiento, decisión de mejorar el modelo antes del render final y revisión del resultado en Blender |
+**Herramienta:** Claude, de Anthropic.
 
-> Completar y ajustar cada fila con lo que realmente hizo el autor.
+**Punto de partida.** El autor elaboró en Blender los modelos iniciales de la estación (andenes,
+foso de vías, vagón, escalera, muros y luminarias) y seleccionó las fotografías de referencia.
+Como esos modelos tenían problemas de proporción, escala y acabado, se rehicieron con apoyo de
+la IA como scripts procedurales en Python (`bpy`), tomando como base los modelos del autor, las
+fotografías y sus indicaciones. Todos los scripts fueron ejecutados, revisados y validados por el
+autor en Blender, quien puede explicar técnicamente cada componente.
+
+| Fecha | Uso de la herramienta | Contribución del autor |
+|---|---|---|
+| 2026-11-23 (antes de crear el repositorio) | Plan de trabajo por fases, propuesta de distribución de la estación y primera versión del script de geometría (`01_geometria_base.py`) a partir de los modelos iniciales del autor | Tema, objetivos y alcance; modelos iniciales en Blender; fotografías de referencia; decisión de rehacer los modelos como scripts; ejecución y revisión en Blender |
+| 2026-11-24 | Reescritura (v2) del script de geometría para seguir con más fidelidad las fotografías de referencia | Selección de las fotografías, corrección de proporciones, creación del repositorio en GitHub y revisión del resultado |
+| 2026-11-25 | Módulos compartidos (`layout.py`, `lib_bpy.py`, `lib_materiales.py`), vagón y torniquetes (`02_vagon_y_accesos.py`), materiales procedurales, iluminación con parpadeo y niebla, primer recorrido de cámara y ajuste de sombras de EEVEE | Decisiones de diseño del vagón, la paleta y los estados de las luminarias; detección de defectos (vagón flotando, escena sin cámara, memoria de sombras agotada) y revisión de los cuadros de verificación |
+| 2026-11-26 a 27 | Ampliación del escenario (`03_pasillos.py`, `04_detalles.py`, `05_tren.py`), reorganización de los scripts 00 a 08 con cámara por longitud de arco, ajustes de iluminación, sintetizador de audio (`09_audio.py`) y comandos de FFmpeg | Idea de ampliar la estación con pasillos y un tren en movimiento, recorrido narrativo y encuadres, render completo de 2,520 cuadros, ajuste auditivo del sonido del tren y codificación del video |
+| 2026-11-28 | Suite de 12 pruebas automáticas (`10_pruebas.py`), gráficas con Matplotlib, borradores y revisión de estilo del documento técnico | Ejecución y validación de las pruebas, revisión del video cuadro por cuadro y revisión y adaptación de todo el documento |
+| 2026-11-29 | Revisión del documento contra la rúbrica, presentación en PowerPoint y corrección de esta bitácora | Revisión de los cambios y aprobación final de los entregables |
+
+No se usaron texturas, modelos ni audios de terceros o prefabricados por IA.

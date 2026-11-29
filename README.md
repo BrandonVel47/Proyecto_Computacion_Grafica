@@ -36,10 +36,10 @@ El recorrido de 105 segundos parte de un túnel oscuro, muestra el paso de un tr
 ```text
 ├── LaLineaCero.blend       Escena principal de Blender
 ├── scripts/                Scripts bpy numerados en orden de ejecución y módulos compartidos
-├── renders/                Video final (LaLineaCero.mp4), pista de audio y registros de FFmpeg
-├── docs/                   Bitácora de uso de IA, informe de pruebas y fuentes de referencia
-│   └── referencias/
-├── texturas/               LICENCIAS.md (el proyecto usa materiales 100 % procedurales)
+├── renders/                Video final (LaLineaCero.mp4), versión sin audio, pista de audio y capturas
+├── docs/                   Reporte técnico (PDF), presentación (PPTX), bitácora de IA e informe de pruebas
+│   └── referencias/        FUENTES.md: fuentes de las fotos de referencia (no se incluyen las imágenes)
+├── texturas/               LICENCIAS.md (no se usan recursos de terceros; materiales 100 % procedurales)
 └── README.md
 ```
 
@@ -95,6 +95,12 @@ El recorrido de 105 segundos parte de un túnel oscuro, muestra el paso de un tr
 | `lib_bpy.py` | Funciones auxiliares de modelado con `bmesh` |
 | `lib_materiales.py` | Constructor de nodos para materiales PBR procedurales |
 
+## Entregables
+
+- **Documento técnico:** [`docs/Reporte_Proyecto_Final.pdf`](docs/Reporte_Proyecto_Final.pdf)
+- **Presentación:** [`docs/Presentacion_La_Linea_Cero.pptx`](docs/Presentacion_La_Linea_Cero.pptx)
+- **Producto funcional (video):** [`renders/LaLineaCero.mp4`](renders/LaLineaCero.mp4)
+
 ## Evidencias visuales
 
 - **Video final con audio (105 s, 1080p, 24 fps):** [`renders/LaLineaCero.mp4`](renders/LaLineaCero.mp4)
@@ -115,4 +121,4 @@ El recorrido de 105 segundos parte de un túnel oscuro, muestra el paso de un tr
 
 - **Atribución de texturas y recursos:** [`texturas/LICENCIAS.md`](texturas/LICENCIAS.md)
 - **Uso de herramientas de IA:** [`docs/uso_ia.md`](docs/uso_ia.md)
-- **Fotografías de referencia (solo guía visual):** [`docs/referencias/FUENTES.md`](docs/referencias/FUENTES.md)
+- **Fotografías de referencia (solo guía visual; las imágenes no se redistribuyen):** [`docs/referencias/FUENTES.md`](docs/referencias/FUENTES.md)
